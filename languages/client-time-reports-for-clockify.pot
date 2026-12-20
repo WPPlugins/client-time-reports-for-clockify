@@ -1,0 +1,101 @@
+# Copyright (C) 2026 VialMESH
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Client Time Reports for Clockify 2.0.15\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/client-time-reports-for-clockify\n"
+"POT-Creation-Date: 2026-05-15 08:30+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: client-time-reports-for-clockify\n"
+
+msgid "Features & Help"
+msgstr ""
+
+msgid "Quick setup guidance, free plugin capabilities and details about the optional Pro add-on."
+msgstr ""
+
+msgid "Optional agency add-on"
+msgstr ""
+
+msgid "Need more advanced agency reporting?"
+msgstr ""
+
+msgid "This free plugin is fully functional for creating client time reports from Clockify. A separate Pro add-on is available from ViralMESH for agencies that need branded report layouts, PDF exports, report snapshots, advanced billing insights and extended automation."
+msgstr ""
+
+msgid "View Pro features"
+msgstr ""
+
+msgid "Open features and help"
+msgstr ""
+
+msgid "Free plugin"
+msgstr ""
+
+msgid "Included features"
+msgstr ""
+
+msgid "The WordPress.org version is a fully working Clockify client reporting plugin. Its included features can be used without a ViralMESH account or payment."
+msgstr ""
+
+msgid "Connect to the Clockify API with your own Clockify API key and Workspace ID."
+msgstr ""
+
+msgid "Import Clockify clients and projects for easier client setup."
+msgstr ""
+
+msgid "Create multiple client records and map them to Clockify clients or selected projects."
+msgstr ""
+
+msgid "Generate secure noindex client report pages with tracked time, billable time and optional cost estimates."
+msgstr ""
+
+msgid "Run manual syncs, cron-based refreshes and scheduled report emails for active clients."
+msgstr ""
+
+msgid "Use weekly, monthly or quarterly billing-period options."
+msgstr ""
+
+msgid "Optional Pro add-on"
+msgstr ""
+
+msgid "Advanced agency reporting"
+msgstr ""
+
+msgid "Client Time Reports Pro is a separate plugin available from ViralMESH. It is intended for agencies and freelancers that need a more advanced reporting workflow on top of the free Clockify reporting foundation."
+msgstr ""
+
+msgid "Branded report layouts for a more polished client presentation."
+msgstr ""
+
+msgid "PDF report exports for sharing, archiving and invoicing workflows."
+msgstr ""
+
+msgid "Report snapshots and history tools for reviewing previous periods."
+msgstr ""
+
+msgid "Advanced billing dashboards, usage insights and agency overview screens."
+msgstr ""
+
+msgid "Extended email automation and client communication options."
+msgstr ""
+
+msgid "White-label and presentation settings for agencies."
+msgstr ""
+
+msgid "View Pro features on ViralMESH"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Useful links"
+msgstr ""
+
+msgid "Clockify API documentation"
+msgstr ""
+
+msgid "ViralMESH website"
+msgstr ""
